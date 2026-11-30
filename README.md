@@ -1,6 +1,6 @@
 # 🕐 World Time Dashboard
 
-> 🌐 **UTC Time:** `2026-11-29 12:13:53 UTC`
+> 🌐 **UTC Time:** `2026-11-30 14:02:44 UTC`
 
 ---
 
@@ -8,12 +8,12 @@
 
 | Country | Local Time | UTC Offset |
 |---------|-----------|------------|
-| 🇳🇵 Nepal | **Sunday, 29 Nov 2026  05:58 PM** | UTC+05:45 |
-| 🇮🇳 India | **Sunday, 29 Nov 2026  05:43 PM** | UTC+05:30 |
-| 🇦🇺 Australia | **Sunday, 29 Nov 2026  11:13 PM** | UTC+11:00 |
-| 🇺🇸 United States | **Sunday, 29 Nov 2026  07:13 AM** | UTC-05:00 |
-| 🇵🇭 Philippines | **Sunday, 29 Nov 2026  08:13 PM** | UTC+08:00 |
-| 🇳🇬 Nigeria | **Sunday, 29 Nov 2026  01:13 PM** | UTC+01:00 |
+| 🇳🇵 Nepal | **Monday, 30 Nov 2026  07:47 PM** | UTC+05:45 |
+| 🇮🇳 India | **Monday, 30 Nov 2026  07:32 PM** | UTC+05:30 |
+| 🇦🇺 Australia | **Tuesday, 01 Dec 2026  01:02 AM** | UTC+11:00 |
+| 🇺🇸 United States | **Monday, 30 Nov 2026  09:02 AM** | UTC-05:00 |
+| 🇵🇭 Philippines | **Monday, 30 Nov 2026  10:02 PM** | UTC+08:00 |
+| 🇳🇬 Nigeria | **Monday, 30 Nov 2026  03:02 PM** | UTC+01:00 |
 
 ---
 
@@ -21,8 +21,8 @@
 
 | | Time |
 |---|---|
-| 🌐 UTC | `12:13 PM` |
-| 🇳🇵 Nepal (NPT) | `05:58 PM` |
+| 🌐 UTC | `02:02 PM` |
+| 🇳🇵 Nepal (NPT) | `07:47 PM` |
 | ⏩ Difference | Nepal is **5 hours 45 minutes ahead** of UTC |
 
 > 💡 **Fun fact:** Nepal is one of the few countries in the world with a **+5:45 offset** — a rare 45-minute timezone that sets it apart from all its neighbours!
@@ -31,10 +31,10 @@
 
 ## 💬 Quote of the Day
 
-> *"An unexamined life is not worth living."*
+> *"Spread love everywhere you go."*
 >
-> — **Socrates**
+> — **Mother Teresa**
 
 ---
 
-<sub>⏰ Auto-updated every day at **9:00 AM IST** · Last run: 29 Nov 2026, 12:13 UTC</sub>
+<sub>⏰ Auto-updated every day at **9:00 AM IST** · Last run: 30 Nov 2026, 14:02 UTC</sub>
