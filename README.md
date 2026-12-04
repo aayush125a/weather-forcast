@@ -1,6 +1,6 @@
 # 🕐 World Time Dashboard
 
-> 🌐 **UTC Time:** `2026-12-03 02:43:48 UTC`
+> 🌐 **UTC Time:** `2026-12-04 04:36:21 UTC`
 
 ---
 
@@ -8,12 +8,12 @@
 
 | Country | Local Time | UTC Offset |
 |---------|-----------|------------|
-| 🇳🇵 Nepal | **Thursday, 03 Dec 2026  08:28 AM** | UTC+05:45 |
-| 🇮🇳 India | **Thursday, 03 Dec 2026  08:13 AM** | UTC+05:30 |
-| 🇦🇺 Australia | **Thursday, 03 Dec 2026  01:43 PM** | UTC+11:00 |
-| 🇺🇸 United States | **Wednesday, 02 Dec 2026  09:43 PM** | UTC-05:00 |
-| 🇵🇭 Philippines | **Thursday, 03 Dec 2026  10:43 AM** | UTC+08:00 |
-| 🇳🇬 Nigeria | **Thursday, 03 Dec 2026  03:43 AM** | UTC+01:00 |
+| 🇳🇵 Nepal | **Friday, 04 Dec 2026  10:21 AM** | UTC+05:45 |
+| 🇮🇳 India | **Friday, 04 Dec 2026  10:06 AM** | UTC+05:30 |
+| 🇦🇺 Australia | **Friday, 04 Dec 2026  03:36 PM** | UTC+11:00 |
+| 🇺🇸 United States | **Thursday, 03 Dec 2026  11:36 PM** | UTC-05:00 |
+| 🇵🇭 Philippines | **Friday, 04 Dec 2026  12:36 PM** | UTC+08:00 |
+| 🇳🇬 Nigeria | **Friday, 04 Dec 2026  05:36 AM** | UTC+01:00 |
 
 ---
 
@@ -21,8 +21,8 @@
 
 | | Time |
 |---|---|
-| 🌐 UTC | `02:43 AM` |
-| 🇳🇵 Nepal (NPT) | `08:28 AM` |
+| 🌐 UTC | `04:36 AM` |
+| 🇳🇵 Nepal (NPT) | `10:21 AM` |
 | ⏩ Difference | Nepal is **5 hours 45 minutes ahead** of UTC |
 
 > 💡 **Fun fact:** Nepal is one of the few countries in the world with a **+5:45 offset** — a rare 45-minute timezone that sets it apart from all its neighbours!
@@ -31,10 +31,10 @@
 
 ## 💬 Quote of the Day
 
-> *"Do not go where the path may lead; go instead where there is no path."*
+> *"You will face many defeats in life, but never let yourself be defeated."*
 >
-> — **Ralph Waldo Emerson**
+> — **Maya Angelou**
 
 ---
 
-<sub>⏰ Auto-updated every day at **9:00 AM IST** · Last run: 03 Dec 2026, 02:43 UTC</sub>
+<sub>⏰ Auto-updated every day at **9:00 AM IST** · Last run: 04 Dec 2026, 04:36 UTC</sub>
